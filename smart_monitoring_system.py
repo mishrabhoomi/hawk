@@ -8,17 +8,17 @@ import time
 from twilio.rest import Client
 from dotenv import load_dotenv
 load_dotenv()
-# ================= EMAIL SETTINGS =================
+# EMAIL SETTINGS 
 sender_email = os.getenv("SENDER_EMAIL")
 app_password = os.getenv("APP_PASSWORD")
 receiver_email = os.getenv("RECEIVER_EMAIL")
-# ================= WHATSAPP SETTINGS =================
+# WHATSAPP SETTINGS 
 account_sid = os.getenv("ACCOUNT_SID")
 auth_token = os.getenv("AUTH_TOKEN")
 
 twilio_whatsapp_number = os.getenv("TWILIO_WHATSAPP_NUMBER")
 receiver_whatsapp_number = os.getenv("RECEIVER_WHATSAPP_NUMBER")
-# ====================================================
+
 
 # Load YOLO Model
 model = YOLO("yolov8n.pt")
@@ -42,9 +42,7 @@ try:
 except:
     detection_id = 1
 
-# ====================================================
 # SMART NOTIFICATION SETTINGS
-# ====================================================
 
 cooldown_seconds = 60
 last_notification_time = 0
@@ -84,7 +82,7 @@ A captured image has been attached to this email for verification.
     except Exception as e:
         print("Email Error:", e)
 
-# ================= WHATSAPP FUNCTION =================
+# WHATSAPP FUNCTION 
 
 def send_whatsapp(person_count):
 
@@ -121,7 +119,7 @@ A captured image has been sent to your registered email address for verification
 
         print("WhatsApp Error:", e)
 
-# ================= MAIN LOOP =================
+# MAIN LOOP 
 
 while True:
 
@@ -196,7 +194,7 @@ while True:
         if person_detected:
             send_notification = True
 
-    # ================= SEND NOTIFICATION =================
+    # SEND NOTIFICATION 
 
     if send_notification:
 
@@ -245,8 +243,7 @@ while True:
 
         last_notification_time = current_time
 
-    # ================= DISPLAY CAMERA =================
-
+    # DISPLAY CAMERA 
     cv2.imshow(
         "Smart Monitoring System",
         frame
@@ -255,7 +252,7 @@ while True:
     if cv2.waitKey(1) & 0xFF == 27:
         break
 
-# ================= CLEANUP =================
+# CLEANUP 
 
 camera.release()
 cv2.destroyAllWindows()
