@@ -1,0 +1,14 @@
+# YOLOv8 model for real-time human detection
+ultralytics
+
+# OpenCV library for webcam access and image processing
+opencv-python
+
+# Gmail integration for sending Email alerts
+yagmail
+
+# Twilio API for sending WhatsApp notifications
+twilio
+
+# Secure loading of environment variables from the .env file
+python-dotenv
