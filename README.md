@@ -1,20 +1,14 @@
-<p align="center">
-  <img src="assets/HAWKlogo.png" alt="HAWK Logo" width="400">
-</p>
+<div align="center">
 
-<h1 align="center">HAWK</h1>
+<img src="assets/HAWKlogo.png" width="250">
 
-<p align="center">
-  <strong>AI-Powered Smart Monitoring System for Human Presence Detection with Real-Time Email and WhatsApp Alerts</strong>
-</p>
+# HAWK
 
-<p align="center">
-  <em>See Smarter. Respond Faster.</em>
-</p>
+**AI-Powered Smart Monitoring System for Human Presence Detection with Real-Time Email and WhatsApp Alerts**
 
-<hr>
+*See Smarter. Respond Faster.*
 
-## Why HAWK?
+</div>
 
 Inspired by the sharp vision and quick response of a hawk, **HAWK** continuously monitors its surroundings, detects human presence in real time, and immediately alerts the user whenever activity is observed.
 
