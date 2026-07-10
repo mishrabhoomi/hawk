@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/HAWKlogo.png" alt="HAWK Logo" width="220">
+</p>
+<h1 align="center">HAWK</h1>
+<p align="center">
+AI-Powered Smart Monitoring System for Human Presence Detection with Real-Time Email and WhatsApp Alerts
+</p>
+
 # HAWK
 
 ### AI-Powered Smart Monitoring System for Human Presence Detection with Real-Time Email and WhatsApp Alerts
