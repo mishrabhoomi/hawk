@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/HAWKlogo.png" width="250">
+<img src="assets/HAWK-Logo.png" width="250">
 
 ## HAWK
 
