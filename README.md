@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/HAWKlogo.png" alt="HAWK Logo" width="180">
+  <img src="assets/HAWKlogo.png" alt="HAWK Logo" width="400">
 </p>
 
 <h1 align="center">HAWK</h1>
