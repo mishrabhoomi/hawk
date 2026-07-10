@@ -2,7 +2,7 @@
 
 <img src="assets/HAWKlogo.png" width="250">
 
-# HAWK
+## HAWK
 
 **AI-Powered Smart Monitoring System for Human Presence Detection with Real-Time Email and WhatsApp Alerts**
 
@@ -10,11 +10,13 @@
 
 </div>
 
-Inspired by the sharp vision and quick response of a hawk, **HAWK** continuously monitors its surroundings, detects human presence in real time, and immediately alerts the user whenever activity is observed.
+## Why HAWK?
 
-Rather than functioning as a traditional surveillance recorder, HAWK focuses on identifying meaningful events and delivering timely notifications. By combining Artificial Intelligence with real-time communication services, it offers a lightweight, efficient, and intelligent monitoring solution.
+Inspired by the keen vision and rapid response of a hawk, **HAWK** is designed to intelligently monitor its surroundings and notify users the moment human activity is detected.
 
----
+Unlike traditional surveillance systems that continuously record footage for later review, HAWK follows an event-driven approach. It focuses on detecting meaningful activity, capturing visual evidence, and delivering real-time notifications through **Email** (with the captured image attached) and **WhatsApp** (with detection details).
+
+By combining Artificial Intelligence, Computer Vision, and automated notifications, HAWK provides a lightweight, practical, and efficient smart monitoring solution suitable for homes, offices, laboratories, and small-scale security applications.
 
 ## Overview
 
